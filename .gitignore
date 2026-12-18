@@ -56,6 +56,10 @@ outputs/checkpoints/*.onnx
 !data/splits/*.csv
 !data/README.md
 
+# Presentation Frontend Build Artifacts
+presentation/node_modules/
+presentation/dist/
+
 # Secrets & Environment Variables
 .env
 .env.*
